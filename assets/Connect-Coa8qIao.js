@@ -1,0 +1,1 @@
+import{K as e,Ut as t,fi as n,hi as r,ui as i,vi as a,xi as o}from"./index-kq68N4Bt.js";var s=o(a(),1),c=i();function l(){let{code:i}=r(),a=!!(i&&/^[A-Za-z0-9_-]{8,64}$/.test(i));return s.useEffect(()=>{a&&(e(i),t(`Meal analysis connected on this device`,{tone:`ok`}))},[a,i]),c.jsx(n,{to:a?`/nutrition/photo`:`/nutrition/settings`,replace:!0})}export{l as default};
