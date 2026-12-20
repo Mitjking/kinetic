@@ -1,5 +1,5 @@
 /* Kinetic service worker: keeps the app shell cached so it opens without a connection. */
-const CACHE = 'kinetic-v1'
+const CACHE = 'kinetic-v2'
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-192.png'])))
